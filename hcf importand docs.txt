@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "site": "human-care-foundation-61556-ce01e",
+
+    "public": "public",
+    ...
+  }
+}
